@@ -35,6 +35,8 @@ This project focuses on forecasting retail demand using historical Walmart sales
 
 # Dataset
 Walmart Sales Dataset (Kaggle)
+ Link: https://www.kaggle.com/c/walmart-recruiting-store-sales-forecasting/data
+Note: Due to size limitations, the dataset is not included in this repository. Please download it from the above link and place the CSV files in the project directory before running the code.
 
 # Conclusion
 Developed a robust demand forecasting model that captures trend and seasonality, providing actionable insights for business decision-making.
